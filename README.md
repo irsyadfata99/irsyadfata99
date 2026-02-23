@@ -32,7 +32,7 @@ Currently open to **remote opportunities** 🌍
 |--------|-------------|-------|
 | [RMU](https://github.com/irsyadfata99/RMU) | POS & Inventory management system | TypeScript |
 | [internet-subscription-system](https://github.com/irsyadfata99/internet-subscription-system) | Internet subscription management with automated billing | JavaScript |
-| [next-landing](https://github.com/irsyadfata99/next-landing) | Landing page template | Next.js |
+| [Certificate-Management-System](https://github.com/irsyadfata99/next-landing](https://github.com/irsyadfata99/be-management-certificate)) | Auto Generate certificate | ExpressJs |
 
 ---
 
