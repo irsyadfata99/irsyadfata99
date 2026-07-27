@@ -1,54 +1,39 @@
-# Hey, I'm Irsyad 👋
-
-> I teach coding by day, and build web apps to fix broken procedures by night.
-
-I'm a full-stack developer (heavy on the backend) based in Bandung, Indonesia 🇮🇩. What drives me is simple — whenever I see an inefficient process or a manual workflow that shouldn't exist, I build something to fix it. Technology should make life easier, and I take that seriously.
-
-Currently open to **remote opportunities** 🌍
+# Irsyad Fata Alaidi
+**Backend JavaScript Developer · Node.js · Express · NestJS · SaaS & POS**  
+I build production APIs and server-side systems. Selected work below.
 
 ---
 
-## 🛠️ Tech Stack
-
-**Backend**
-- Node.js · Express.js · TypeScript
-- REST API · JWT Auth
-- Jest (unit & integration testing)
-
-**Database**
-- PostgreSQL · MySQL · MongoDB
-
-**Frontend**
-- React · Next.js · TypeScript
-
-**Tools**
-- Git · Postman · Docker (learning)
+### 🔧 Stack
+- **Backend:** Node.js · Express · NestJS · Python (FastAPI / Flask)
+- **Frontend:** Next.js · React · Vue
+- **Databases:** MySQL · PostgreSQL · MongoDB · Redis
+- **Infra & Tools:** Vercel · Railway · Docker · Git
+- **Other:** Laravel (full-stack) · WhatsApp Business API
 
 ---
 
-## 🚀 Projects
-
-| Project | Description | Stack |
-|--------|-------------|-------|
-| [RMU](https://github.com/irsyadfata99/RMU) | POS & Inventory management system | TypeScript |
-| [internet-subscription-system](https://github.com/irsyadfata99/internet-subscription-system) | Internet subscription management with automated billing | JavaScript |
-| [Certificate-Management-System](https://github.com/irsyadfata99/next-landing](https://github.com/irsyadfata99/be-management-certificate)) | Auto Generate certificate | ExpressJs |
-
----
-
-## 🎯 What I'm Up To
-
-- 🔨 Building a **Freelance Invoice Management System** (Express + TypeScript + Prisma + PostgreSQL)
-- 📖 Leveling up on **TypeScript**, **Prisma ORM**, and **Docker**
-- 🌍 Looking for **remote backend/fullstack roles**
+### 🚀 Selected Projects
+- **autoreminder.id** — Multi-tenant SaaS (Node/Express) for automated billing reminders via WhatsApp. · [Live Demo](#) · [Repo](#)
+- **RMU POS** — Custom POS & inventory backend for retail (Express + Next.js), multi-outlet. · [Live Demo](#) · [Repo](#)
+- **Website School / PPDB** — Laravel full-stack school system + online registration automation. · [Live Demo](#) · [Repo](#)
+- **koperasi-saas** — Cooperative management SaaS backend. · [Repo](#)
+- **saas_teller** — SaaS teller / subscription system. · [Repo](#)
 
 ---
 
-## 📫 Let's Connect
-
-- 📍 Bandung, Indonesia
-- 💼 Open to remote work globally
+### 📜 Certifications
+- **Dicoding:** Memulai Pemrograman dengan Python · Belajar Dasar AI (Nov 2025)
+- **In Progress:** MongoDB Skill Badges · Microsoft Azure AI Fundamentals · AWS Cloud Practitioner · Cisco Python Essentials
 
 ---
 
-*"If it's broken or slow, there's probably a web app that can fix it."*
+### 🤝 Open to
+Freelance · Contract · Remote backend / API work — SaaS, POS/ERP, WhatsApp automation, full-stack web apps (backend-led).
+
+---
+
+### 🔗 Links
+- **LinkedIn:** [linkedin.com/in/irsyadfata](https://linkedin.com/in/irsyadfata)
+- **Email:** irsyadfata99@gmail.com
+- **Location:** Bandung, Indonesia 🇮🇩
